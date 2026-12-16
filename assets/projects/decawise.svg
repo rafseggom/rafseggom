@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" fill="none" role="img" aria-label="decawise project card">
+  <style>
+    .breathe { animation: breathe 5.5s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: .7; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .breathe { animation: none; opacity: .9; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1B26"/>
+      <stop offset="1" stop-color="#15161E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FBBF24" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="398" height="168" rx="14"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="398" height="168" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <circle class="breathe" cx="368" cy="-6" r="120" fill="url(#glow)"/>
+    <rect x="0" y="1" width="400" height="2" fill="url(#topline)"/>
+  </g>
+  <rect x="1" y="1" width="398" height="168" rx="14" stroke="#2A2E42" stroke-width="1"/>
+  <text x="22" y="38" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#E6EDF3" letter-spacing="-0.2">decawise</text>
+  <rect x="293" y="19" width="85" height="19" rx="9.5" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="335.5" y="32" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#FBBF24" letter-spacing="1.1">MOBILE GAME</text>
+  <text x="22" y="62" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA5CE">Smart10 board-game adaptation built with Vite,</text>
+  <text x="22" y="80" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA5CE">TypeScript and Capacitor, ready for Android.</text>
+  <rect x="22" y="97" width="75" height="20" rx="6" fill="#FBBF24" fill-opacity="0.08" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="1"/><text x="59.5" y="111" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="500" fill="#C0CAF5">TypeScript</text><rect x="103" y="97" width="45" height="20" rx="6" fill="#FBBF24" fill-opacity="0.08" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="1"/><text x="125.5" y="111" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="500" fill="#C0CAF5">React</text><rect x="154" y="97" width="69" height="20" rx="6" fill="#FBBF24" fill-opacity="0.08" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="1"/><text x="188.5" y="111" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="500" fill="#C0CAF5">Capacitor</text><rect x="229" y="97" width="57" height="20" rx="6" fill="#FBBF24" fill-opacity="0.08" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="1"/><text x="257.5" y="111" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="500" fill="#C0CAF5">Android</text>
+  <line x1="22" y1="131" x2="378" y2="131" stroke="#2A2E42" stroke-width="1"/>
+  <circle cx="26" cy="147" r="3.5" fill="#3178C6"/>
+  <text x="36" y="151" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#9AA5CE">TypeScript</text>
+  <text x="378" y="151" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#FBBF24">Web + Android</text>
+</svg>

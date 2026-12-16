@@ -19,10 +19,17 @@
   <a href="https://forms.gle/k4AaCDsqD5LRb5u66" target="_blank">
     <img src="https://img.shields.io/badge/Contact_Me-Form-D14836?style=for-the-badge&logo=gmail&logoColor=red" alt="Google Forms" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=rafseggom&label=PROFILE+VIEWS&color=2F81F7&style=for-the-badge" alt="Profile views" />
+
+  <br>
+
+  <img src="assets/terminal.svg" width="700" alt="rafael@sevilla terminal session" />
 
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🎯 About Me
 
@@ -40,7 +47,9 @@ const rafael = {
 
 Software engineering student focused on **practical solutions** and **agile workflows**. I work with Scrum methodologies, follow GitFlow for version control, and build full-stack applications that solve real problems.
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -48,6 +57,7 @@ Software engineering student focused on **practical solutions** and **agile work
 
 ### 💻 Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -60,12 +70,20 @@ Software engineering student focused on **practical solutions** and **agile work
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+
+### ⛓️ Web3 & Blockchain
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethers&logoColor=white)
+![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
+![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=for-the-badge&logo=openzeppelin&logoColor=white)
 
 ### ⚙️ DevOps & Tools
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -76,7 +94,19 @@ Software engineering student focused on **practical solutions** and **agile work
 
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
+
+## 🧭 Skill Map
+
+<div align="center">
+  <img src="assets/skill-radar.svg" width="440" alt="Skill map radar: frontend, backend, data, web3, devops and architecture" />
+</div>
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 📊 Engineering Metrics
 
@@ -98,33 +128,38 @@ Software engineering student focused on **practical solutions** and **agile work
   
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🧩 Featured Projects
 
 <div align="center">
-    <a href="https://github.com/rafseggom/team-sorter">
-      <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/pin/?username=rafseggom&repo=team-sorter&theme=tokyonight&hide_border=true&icon_color=2F81F7" alt="Team Sorter" />
-    </a>
+    <a href="https://github.com/rafseggom/TraDeck">
+      <img src="assets/projects/tradeck.svg" width="400" alt="TraDeck — trading-card dApp on-chain" />
+    </a>&nbsp;
+    <a href="https://github.com/rafseggom/Watchbug_TFG">
+      <img src="assets/projects/watchbug.svg" width="400" alt="Watchbug — open-source bug-reporting SDK" />
+    </a>&nbsp;
+    <a href="https://github.com/rafseggom/ffchecker">
+      <img src="assets/projects/ffchecker.svg" width="400" alt="Flag Matrix — feature flag explorer for VS Code" />
+    </a>&nbsp;
+    <a href="https://github.com/rafseggom/SecreTifo">
+      <img src="assets/projects/secretifo.svg" width="400" alt="SecreTifo — Secret Santa organizer for football shirts" />
+    </a>&nbsp;
     <a href="https://github.com/rafseggom/decawise">
-      <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/pin/?username=rafseggom&repo=decawise&theme=tokyonight&hide_border=true&icon_color=2F81F7" alt="decawise" />
-    </a>
-    <a href="https://github.com/rafseggom/amigo-invisible">
-      <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/pin/?username=rafseggom&repo=amigo-invisible&theme=tokyonight&hide_border=true&icon_color=2F81F7" alt="Amigo Invisible" />
-    </a>
+      <img src="assets/projects/decawise.svg" width="400" alt="decawise — Smart10 board-game adaptation" />
+    </a>&nbsp;
     <a href="https://github.com/rafseggom/pokehelper-tool">
-      <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/pin/?username=rafseggom&repo=pokehelper-tool&theme=tokyonight&hide_border=true&icon_color=2F81F7" alt="Type Covering Calculator" />
+      <img src="assets/projects/pokehelper.svg" width="400" alt="pokehelper-tool — Pokémon team helper" />
     </a>
-    <a href="https://github.com/rafseggom/voltorb-flip-solver">
-      <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/pin/?username=rafseggom&repo=voltorb-flip-solver&theme=tokyonight&hide_border=true&icon_color=2F81F7" alt="Voltorb Flip Solver" />
-    </a>
-    <a href="https://github.com/rafseggom/Criptografia_EVCS">
-      <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/pin/?username=rafseggom&repo=Criptografia_EVCS&theme=tokyonight&hide_border=true&icon_color=2F81F7" alt="Criptografía EVCS" />
-    </a>
-    
+    <br>
+    <sub>Click any card to open the repo — demos and docs live inside each one.</sub>
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🐍 Contribution History
 
@@ -132,7 +167,9 @@ Software engineering student focused on **practical solutions** and **agile work
   <img src="https://github.com/rafseggom/rafseggom/raw/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Animation" />
 </div>
 
---- 
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 💼 Workflow Architecture
 
@@ -149,8 +186,9 @@ class MyWorkflow:
     def tech_stack(self):
         return {
             "backend": ["Spring Boot", "Django", "Laravel"],
-            "frontend": ["React", "Vite", "Modern CSS"],
+            "frontend": ["React", "TypeScript", "Vite", "Tailwind CSS"],
             "data": ["MySQL", "PostgreSQL", "Data Analysis"],
+            "web3": ["Solidity", "Hardhat", "Ethers.js", "IPFS"],
             "devops": ["Docker", "Kubernetes", "CI/CD"]
         }
     
@@ -158,7 +196,9 @@ class MyWorkflow:
         return "Agile development with GitFlow for organized collaboration"
 ```
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🎓 Education & Skills
 
@@ -166,9 +206,12 @@ class MyWorkflow:
 - 📐 **Project Management**: Scrum, Agile Workflows & PMBOK Fundamentals
 - 🌿 **Version Control**: Git, GitFlow, Branch Management
 - 💻 **Full Stack Development**: Backend, Frontend, Database Design
+- ⛓️ **Web3 & Blockchain**: Solidity, Hardhat, Ethers.js & IPFS
 - 📊 **Data-Driven Development**: Analysis and optimization
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🤝 Let's Connect!
 
@@ -180,3 +223,30 @@ I'm always open to interesting conversations and collaboration opportunities!
 [![Google Forms](https://img.shields.io/badge/Contact_Me-Form-D14836?style=for-the-badge&logo=gmail&logoColor=red)](https://forms.gle/k4AaCDsqD5LRb5u66)
 
 </div>
+
+<br>
+
+<details>
+<summary><sub>🔍 <code>sudo cat easter-egg.txt</code> — only for the curious</sub></summary>
+
+<br>
+
+```bash
+$ ssh curious@rafael
+Access granted. Hidden level unlocked.
+
+while (alive) {
+  eat("tapas");
+  code();
+  learn();
+  repeat();
+}
+```
+
+**A few things that didn't fit in the README:**
+- Debugging method: rubber duck first, breakpoints second.
+- Favourite refactor: deleting code.
+- Favourite git command: `git log --oneline --graph --decorate --all`
+- Still trying to figure out how many side projects is "too many".
+
+</details>
