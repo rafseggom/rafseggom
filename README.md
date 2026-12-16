@@ -38,7 +38,8 @@ const rafael = {
     location: "Sevilla, Spain 🇪🇸",
     education: "Software Engineering @ Universidad de Sevilla",
     contact: "Via Google Form (Link below)",
-    focus: ["Scrum", "GitFlow", "Full Stack Development"],
+    focus: ["Scrum", "GitFlow", "Full Stack Development", "Agentic Development"],
+    agentic: ["OpenCode", "GSD", "SDD", "TDD", "MCP"],
     currentlyLearning: ["Kubernetes", "Microservices", "Cloud Architecture"],
     workingOn: "Building systems that actually solve problems",
     philosophy: "Code that works > Code that impresses"
@@ -46,6 +47,8 @@ const rafael = {
 ```
 
 Software engineering student focused on **practical solutions** and **agile workflows**. I work with Scrum methodologies, follow GitFlow for version control, and build full-stack applications that solve real problems.
+
+Lately I also build with coding agents using **spec-driven development (SDD)** and **TDD** when it fits: spec → plan → tasks → tests, with **OpenCode**, **GSD** and **MCP**. Rule of thumb: I don't merge code I can't explain.
 
 <div align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
@@ -85,6 +88,13 @@ Software engineering student focused on **practical solutions** and **agile work
 ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
 ![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=for-the-badge&logo=openzeppelin&logoColor=white)
 
+### 🤖 AI & Agentic Development
+![OpenCode](https://img.shields.io/badge/OpenCode-100000?style=for-the-badge&logo=opencode&logoColor=white)
+![GSD](https://img.shields.io/badge/GSD-7C3AED?style=for-the-badge)
+![SDD](https://img.shields.io/badge/SDD-2F81F7?style=for-the-badge)
+![TDD](https://img.shields.io/badge/TDD-22C55E?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-4E5EE4?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+
 ### ⚙️ DevOps & Tools
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -101,7 +111,7 @@ Software engineering student focused on **practical solutions** and **agile work
 ## 🧭 Skill Map
 
 <div align="center">
-  <img src="assets/skill-radar.svg" width="440" alt="Skill map radar: frontend, backend, data, web3, devops and architecture" />
+  <img src="assets/skill-radar.svg" width="440" alt="Skill map radar: frontend, backend, agentic dev, web3, devops and architecture" />
 </div>
 
 <div align="center">
@@ -115,16 +125,9 @@ Software engineering student focused on **practical solutions** and **agile work
   <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api?username=rafseggom&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true" height="180" alt="GitHub Stats" />
   <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/top-langs/?username=rafseggom&layout=compact&theme=transparent&hide_border=true&langs_count=8" height="180" alt="Top Languages" />
 
-
   <br>
 
-
   <img src="https://github-readme-streak-stats-sandy-seven.vercel.app/?user=rafseggom&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D" height="180" alt="GitHub Streak" />
-
-  
-  <a href="https://wakatime.com/@rafseggom" target="_blank" rel="noopener noreferrer" style="display: inline-block;">
-  <img src="https://github-readme-stats-ten-rosy-54.vercel.app/api/wakatime?username=rafseggom&layout=compact&theme=transparent&hide_border=true&v=2" height="180" alt="WakaTime Stats" />
-  </a>
   
 </div>
 
@@ -180,6 +183,7 @@ class MyWorkflow:
         self.role = "Software Engineering Student"
         # PMBOK Fundamentals añadido
         self.methodologies = ["Scrum", "Agile", "PMBOK Fundamentals"]
+        self.agentic_dev = ["OpenCode", "GSD", "SDD", "TDD", "MCP"]
         self.version_control = "GitFlow"
         self.architecture = ["MVC", "Microservices", "REST APIs"]
     
@@ -191,6 +195,9 @@ class MyWorkflow:
             "web3": ["Solidity", "Hardhat", "Ethers.js", "IPFS"],
             "devops": ["Docker", "Kubernetes", "CI/CD"]
         }
+    
+    def agentic_loop(self):
+        return "Spec → Plan → Tasks → Tests, with human review and evidence"
     
     def approach(self):
         return "Agile development with GitFlow for organized collaboration"
@@ -207,6 +214,7 @@ class MyWorkflow:
 - 🌿 **Version Control**: Git, GitFlow, Branch Management
 - 💻 **Full Stack Development**: Backend, Frontend, Database Design
 - ⛓️ **Web3 & Blockchain**: Solidity, Hardhat, Ethers.js & IPFS
+- 🤖 **Agentic Development**: SDD, TDD, MCP, `AGENTS.md` & shared skills with OpenCode and GSD
 - 📊 **Data-Driven Development**: Analysis and optimization
 
 <div align="center">
