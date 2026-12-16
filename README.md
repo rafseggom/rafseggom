@@ -181,7 +181,6 @@ class MyWorkflow:
     def __init__(self):
         self.name = "Rafael Segura Gómez"
         self.role = "Software Engineering Student"
-        # PMBOK Fundamentals añadido
         self.methodologies = ["Scrum", "Agile", "PMBOK Fundamentals"]
         self.agentic_dev = ["OpenCode", "GSD", "SDD", "TDD", "MCP"]
         self.version_control = "GitFlow"
