@@ -236,7 +236,7 @@ $ ssh curious@rafael
 Access granted. Hidden level unlocked.
 
 while (alive) {
-  eat("tapas");
+  play("minecraft");
   code();
   learn();
   repeat();
@@ -244,9 +244,9 @@ while (alive) {
 ```
 
 **A few things that didn't fit in the README:**
-- Debugging method: rubber duck first, breakpoints second.
+- Debugging method: `console.log`, `print()` and a rubber duck for the tough bugs.
 - Favourite refactor: deleting code.
-- Favourite git command: `git log --oneline --graph --decorate --all`
+- Favourite git command: `git rerere` — resolve a conflict once, reuse it forever.
 - Still trying to figure out how many side projects is "too many".
 
 </details>
